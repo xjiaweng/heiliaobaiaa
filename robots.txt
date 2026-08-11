@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xjiaweng.github.io/heiliaobaiaa/sitemap.xml
